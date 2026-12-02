@@ -309,3 +309,4 @@ thereby enhancing their ability to understand and interact with mobile UIs.
 | 2023.05 | [Mobile-Env: Building Qualified Evaluation Benchmarks for LLM-GUI Interaction](https://arxiv.org/abs/2305.08144)                                                                     | [Code](https://github.com/X-LANCE/Mobile-Env)                   |
 
 - [Ivy Tendril](https://github.com/Ivy-Interactive/Ivy-Tendril): Open-source GUI software factory and agent harness that handles parallel Git worktrees for you, complete with programmatic verifications and review loops
+- [awesome-agent-phone-use](https://github.com/pichnett/awesome-agent-phone-use): Curated map of the ways an AI agent gets onto a real phone today, iOS and Android: app APIs, agent frameworks, USB and MCP device control, device clouds, emulators, and hardware that taps the screen while a camera reads it
