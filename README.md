@@ -185,6 +185,7 @@ thereby enhancing their ability to understand and interact with mobile UIs.
 
 | Date    | Method                                                                                                                         | Project                                                    |
 | ------- | ------------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------- |
+| 2026.12 | [Manina-4B-HD-1.0: Single-Pass Mobile GUI Grounding at a 1,280-Token Visual Budget](https://arxiv.org/abs/2612.00985) | [Model](https://huggingface.co/manina-ai/Manina-4B-HD-1.0) |
 | 2025.04 | [ViMo: A Generative Visual GUI World Model for App Agent](https://arxiv.org/abs/2504.13936)                                       | [Code](https://ai-agents-2030.github.io/ViMo/)                |
 | 2025.03 | [MP-GUI: Modality Perception with MLLMs for GUI Understanding](https://arxiv.org/abs/2503.14021)                                  | [Code](https://github.com/BigTaige/MP-GUI)                    |
 | 2025.03 | [SpiritSight Agent: Advanced GUI Agent with One Look](https://arxiv.org/abs/2503.03196)                                           | [Model](https://huggingface.co/SenseLLM/SpiritSight-Agent-8B) |
